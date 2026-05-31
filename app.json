@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Lantaw",
+    "slug": "lantaw",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lantaw",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#ffffff" } },
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
